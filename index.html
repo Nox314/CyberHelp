@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CyberHelp - A platform for technical explanations and resources.">
+    <title>CyberHelp</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="icon" href="./images/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <nav class="site-nav" aria-label="Main navigation">
+        <div class="nav-inner">
+            <a class="brand" href="index.html" aria-label="CyberHelp home">Cyber<span>Help</span></a>
+
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="nav-content" id="primary-navigation">
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+                    <li><a href="lexicon.html">Lexicon</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="eastereggs.html">EasterEGG‘s</a></li>
+                </ul>
+                <form class="nav-search" role="search" action="./lexicon.html" method="get">
+                    <label class="visually-hidden" for="site-search">Search CyberHelp</label>
+                    <input id="site-search" name="q" type="search" placeholder="Search...">
+                    <button type="submit" aria-label="Submit search">⌕</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <main class="home-main" aria-labelledby="home-title">
+        <section class="home-hero">
+            <div class="home-shell home-hero-layout">
+                <div class="home-hero-copy">
+                    <p class="home-eyebrow"><span aria-hidden="true"></span> Technology, made clearer</p>
+                    <h1 id="home-title">Understand technology. Navigate it with confidence.</h1>
+                    <p class="home-lede">Explore plain-language definitions, discover useful resources, and make unfamiliar technology easier to understand.</p>
+                    <div class="home-actions">
+                        <a class="home-button home-button-primary" href="lexicon.html">Explore the lexicon <span aria-hidden="true">→</span></a>
+                        <a class="home-button home-button-secondary" href="about.html">About CyberHelp</a>
+                    </div>
+                </div>
+
+                <div class="home-visual" aria-label="CyberHelp platform preview">
+                    <div class="home-visual-orbit orbit-one" aria-hidden="true"></div>
+                    <div class="home-visual-orbit orbit-two" aria-hidden="true"></div>
+                    <div class="home-preview-card">
+                        <div class="home-preview-header">
+                            <span class="home-preview-logo">CH</span>
+                            <span>CyberHelp Lexicon</span>
+                            <span class="home-preview-status" aria-label="Available"></span>
+                        </div>
+                        <div class="home-preview-body">
+                            <p>Today’s topic</p>
+                            <h2>Artificial Intelligence</h2>
+                            <div class="home-preview-search" aria-hidden="true">
+                                <span>Search the lexicon</span>
+                                <b>⌕</b>
+                            </div>
+                            <div class="home-preview-tags" aria-hidden="true">
+                                <span>Technology</span>
+                                <span>Software</span>
+                                <span>Digital life</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="home-floating-note">
+                        <span aria-hidden="true">✦</span>
+                        Plain language, useful context
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="home-explore" aria-labelledby="home-explore-title">
+            <div class="home-shell">
+                <div class="home-section-heading">
+                    <div>
+                        <p class="home-section-kicker"><span>01</span> Start exploring</p>
+                        <h2 id="home-explore-title">Everything you need, in one place</h2>
+                    </div>
+                    <p>Learn the terminology, read the latest update, or find something fun along the way.</p>
+                </div>
+
+                <div class="home-resource-grid">
+                    <a class="home-resource-card home-resource-large" href="lexicon.html">
+                        <div class="home-resource-icon home-icon-teal" aria-hidden="true">A–Z</div>
+                        <span class="home-card-number">01 / LOOK UP</span>
+                        <h3>Digital Lexicon</h3>
+                        <p>Browse clear explanations of apps, artificial intelligence, and other technology terms.</p>
+                        <span class="home-card-link">Browse terms <b aria-hidden="true">↗</b></span>
+                    </a>
+                    <a class="home-resource-card" href="lexicon.html">
+                        <div class="home-resource-icon home-icon-blue" aria-hidden="true">•••</div>
+                        <span class="home-card-number">02 / LEARN</span>
+                        <h3>Technical Guides</h3>
+                        <p>Get straightforward explanations of unfamiliar tools and concepts.</p>
+                        <span class="home-card-link">Read the guides <b aria-hidden="true">↗</b></span>
+                    </a>
+                    <a class="home-resource-card" href="eastereggs.html">
+                        <div class="home-resource-icon home-icon-violet" aria-hidden="true">✳</div>
+                        <span class="home-card-number">03 / DISCOVER</span>
+                        <h3>Easter Eggs</h3>
+                        <p>Find playful Search surprises, games, and quick interactive tools.</p>
+                        <span class="home-card-link">Explore surprises <b aria-hidden="true">↗</b></span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="home-feature" aria-labelledby="home-feature-title">
+            <div class="home-shell home-feature-layout">
+                <div class="home-feature-image">
+                    <img src="./articles/new/G.JPG" alt="A koala wearing sunglasses">
+                    <span>Latest article</span>
+                </div>
+                <div class="home-feature-copy">
+                    <p class="home-section-kicker"><span>02</span> From CyberHelp</p>
+                    <h2 id="home-feature-title">A new starting point for the things you want to understand.</h2>
+                    <p>Browse our growing collection of explainers and introductions, designed to make unfamiliar subjects easier to approach.</p>
+                    <a class="home-feature-link" href="lexicon.html">Read in the lexicon <span aria-hidden="true">→</span></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="home-cta" aria-label="CyberHelp call to action">
+            <div class="home-shell home-cta-inner">
+                <div>
+                    <p>Start with one word.</p>
+                    <h2>What would you like to understand?</h2>
+                </div>
+                <a class="home-button home-button-primary" href="lexicon.html">Browse the lexicon <span aria-hidden="true">→</span></a>
+            </div>
+        </section>
+    </main>
+
+    <div class="home-shell">
+        <footer class="about-footer">
+            <a class="about-footer-link" href="lexicon.html">Looking for a term? Browse the lexicon <span aria-hidden="true">→</span></a>
+            <span>CyberHelp <span aria-hidden="true">·</span> A technical information platform</span>
+        </footer>
+    </div>
+    <script src="index.js" defer></script>
+</body>
+</html>
