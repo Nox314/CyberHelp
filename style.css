@@ -2,6 +2,16 @@
     box-sizing: border-box;
 }
 
+:root {
+    --ink: #09090b;
+    --ink-soft: #18151f;
+    --purple: #7c3aed;
+    --purple-dark: #4c1d95;
+    --purple-light: #ede9fe;
+    --lavender: #f6f3ff;
+    --white: #ffffff;
+}
+
 body {
     margin: 0;
     font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
@@ -2108,4 +2118,292 @@ body {
     .home-resource-card:hover {
         transform: none;
     }
+}
+
+/* Black, violet and white visual system */
+body {
+    color: var(--ink);
+}
+
+.site-nav,
+.eggs-hero,
+.home-cta,
+.latest-article {
+    background: var(--ink);
+}
+
+.nav-toggle:focus-visible,
+.egg-card a:focus-visible,
+.eas­ter-egg-button:focus-visible,
+.about-hero a:focus-visible,
+.about-resource-card a:focus-visible,
+.about-person-card > a:focus-visible,
+.about-footer-link:focus-visible,
+.home-button:focus-visible,
+.home-resource-card:focus-visible,
+.home-feature-link:focus-visible {
+    outline-color: var(--purple);
+}
+
+.brand span,
+.nav-links a.active,
+.latest-article-label,
+.eggs-eyebrow,
+.eggs-count,
+.about-eyebrow,
+.about-section-label,
+.about-principle-mark,
+.about-principle-rule,
+.about-card-number,
+.home-eyebrow,
+.home-section-kicker,
+.home-card-number,
+.home-cta p {
+    color: var(--purple);
+}
+
+.nav-search:focus-within,
+.latest-article-dismiss:focus-visible,
+.egg-card a:hover,
+.eas­ter-egg-button:hover,
+.about-resource-card:hover,
+.about-person-card > a:hover,
+.home-resource-card:hover {
+    border-color: var(--purple);
+}
+
+.nav-search:focus-within {
+    box-shadow: 0 0 0 3px rgb(124 58 237 / 18%);
+}
+
+.nav-search button,
+.nav-links a.active,
+.eas­ter-egg-button,
+.egg-card a:hover,
+.about-button-primary,
+.about-preview-mark,
+.about-note-icon,
+.home-button-primary,
+.home-preview-search b,
+.home-preview-status {
+    color: var(--white);
+    background: var(--purple);
+}
+
+.nav-links a.active {
+    color: var(--white);
+}
+
+.nav-search button,
+.nav-search button:hover,
+.about-button-primary:hover,
+.home-button-primary:hover {
+    background: var(--purple-dark);
+}
+
+.lexicon-main,
+.easter-eggs-main,
+.about-main,
+.home-main {
+    background: var(--lavender);
+}
+
+.easter-eggs-main,
+.about-hero,
+.home-hero {
+    background:
+        radial-gradient(ellipse at 86% 18%, rgb(124 58 237 / 16%), transparent 24rem),
+        linear-gradient(115deg, #ffffff 0%, #f5f1ff 58%, #ede9fe 100%);
+}
+
+.eggs-hero {
+    background: linear-gradient(125deg, var(--ink), var(--purple-dark));
+}
+
+.lexicon-entry,
+.egg-card,
+.eas­ter-egg-card,
+.about-resource-card,
+.about-person-card,
+.about-preview,
+.home-resource-card,
+.home-preview-card,
+.eggs-note,
+.lexicon-loading,
+.lexicon-error {
+    border-color: #ddd6fe;
+    background: var(--white);
+}
+
+.egg-card:hover,
+.about-resource-card:hover,
+.about-person-card > a:hover,
+.home-resource-card:hover {
+    box-shadow: 0 16px 32px rgb(76 29 149 / 12%);
+}
+
+.lexicon-entry .lexicon-summary,
+.eas­ter-eggs-note,
+.eggs-note,
+.about-principle,
+.about-note,
+.egg-card a,
+.eas­ter-egg-card,
+.about-icon-violet,
+.home-icon-violet,
+.about-avatar-blue,
+.home-preview-tags span {
+    background: var(--purple-light);
+}
+
+.lexicon-entry .lexicon-summary,
+.lexicon-entry section h3,
+.lexicon-entry strong,
+.easter-eggs-eyebrow,
+.egg-card h3,
+.egg-card p,
+.eggs-section-heading,
+.eggs-count,
+.about-eyebrow,
+.about-section-label,
+.about-hero h1,
+.about-lede,
+.about-story-copy h2,
+.about-story-copy p,
+.about-section-heading h2,
+.about-people-heading h2,
+.about-resource-card h3,
+.about-resource-card p,
+.about-person-info h3,
+.about-person-info p,
+.home-eyebrow,
+.home-section-kicker,
+.home-hero h1,
+.home-lede,
+.home-section-heading h2,
+.home-feature-copy h2,
+.home-cta h2,
+.home-resource-card h3,
+.home-resource-card p,
+.home-feature-copy > p:not(.home-section-kicker) {
+    color: var(--ink);
+}
+
+.lexicon-entry .lexicon-summary,
+.eas­ter-eggs-note,
+.eggs-note,
+.about-principle,
+.about-note,
+.egg-card a {
+    color: var(--ink-soft);
+}
+
+.egg-card a,
+.eas­ter-egg-button,
+.about-button-primary,
+.home-button-primary {
+    border-color: var(--purple);
+}
+
+.egg-card a:hover,
+.eas­ter-egg-button:hover,
+.about-button-primary:hover,
+.home-button-primary:hover {
+    color: var(--white);
+    background: var(--purple-dark);
+}
+
+.about-icon-teal,
+.about-icon-blue,
+.about-preview-mark,
+.about-avatar-teal,
+.home-icon-teal,
+.home-icon-blue,
+.home-preview-logo,
+.home-preview-body > p,
+.home-preview-kicker,
+.home-resource-card a,
+.home-card-link,
+.home-feature-link,
+.about-resource-card a,
+.about-footer-link,
+.about-text-link {
+    color: var(--purple-dark);
+}
+
+.about-icon-teal,
+.about-icon-blue,
+.about-avatar-teal,
+.home-icon-teal,
+.home-icon-blue,
+.about-preview-mark,
+.home-preview-logo,
+.home-preview-status,
+.about-principle-rule,
+.home-preview-search b {
+    background-color: var(--purple-light);
+}
+
+.about-avatar-blue,
+.about-icon-violet,
+.home-icon-violet {
+    color: var(--purple-dark);
+}
+
+.about-preview-lexicon,
+.about-preview-forum,
+.about-preview-more {
+    color: var(--purple-dark);
+    background: var(--purple-light);
+}
+
+.home-button-secondary,
+.about-button,
+.about-text-link,
+.about-resource-card,
+.about-person-card,
+.home-resource-card {
+    border-color: #ddd6fe;
+}
+
+.home-button-secondary {
+    color: var(--ink);
+    background: rgb(255 255 255 / 82%);
+}
+
+.home-button-secondary:hover {
+    border-color: var(--purple);
+    background: var(--white);
+}
+
+.home-preview-tags span,
+.about-preview-note,
+.home-floating-note {
+    border-color: #ddd6fe;
+    color: var(--purple-dark);
+    background: var(--white);
+}
+
+.home-feature,
+.about-people,
+.about-resources,
+.about-story,
+.about-footer,
+.home-feature,
+.home-cta {
+    border-color: #ddd6fe;
+}
+
+.home-feature {
+    background: var(--white);
+}
+
+.home-feature-image {
+    background: var(--purple);
+}
+
+.home-cta {
+    background:
+        radial-gradient(circle at 85% 20%, rgb(124 58 237 / 28%), transparent 18rem),
+        var(--ink);
 }
